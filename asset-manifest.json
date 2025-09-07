@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/simon-says-game/static/css/main.e6c13ad2.css",
+    "main.js": "/simon-says-game/static/js/main.49d34b17.js",
+    "static/js/453.cca8be19.chunk.js": "/simon-says-game/static/js/453.cca8be19.chunk.js",
+    "index.html": "/simon-says-game/index.html",
+    "main.e6c13ad2.css.map": "/simon-says-game/static/css/main.e6c13ad2.css.map",
+    "main.49d34b17.js.map": "/simon-says-game/static/js/main.49d34b17.js.map",
+    "453.cca8be19.chunk.js.map": "/simon-says-game/static/js/453.cca8be19.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.49d34b17.js"
+  ]
+}
